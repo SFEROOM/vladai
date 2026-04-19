@@ -5,4 +5,7 @@ apscheduler==3.11.0
 openai==0.28.0
 
 # Security and environment
-python-dotenv==1.0.0 
+python-dotenv==1.0.0
+
+# HTTP client (Kie.ai Wan API)
+requests==2.32.3
